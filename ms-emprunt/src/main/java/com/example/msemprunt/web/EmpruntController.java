@@ -11,9 +11,9 @@ import java.util.List;
 @RestController
 public class EmpruntController {
 
-    private EmpruntRepository empruntRepository;
-    private EtudiantOpenFeign etudiantOpenFeign;
-    private LivreOpenFeign livreOpenFeign;
+    final private EmpruntRepository empruntRepository;
+    final private EtudiantOpenFeign etudiantOpenFeign;
+    final private LivreOpenFeign livreOpenFeign;
 
     public EmpruntController(EmpruntRepository empruntRepository,
                              EtudiantOpenFeign etudiantOpenFeign,

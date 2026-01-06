@@ -18,7 +18,7 @@ public class Emprunt {
     private Long idLivre;
 //    private LocalDate dateEmprunt;
 //    private LocalDate dateReturn;
-    private LocalDate dateEmprunt;
+    private Date dateEmprunt;
 
     @Transient
     private Etudiant etudiant;

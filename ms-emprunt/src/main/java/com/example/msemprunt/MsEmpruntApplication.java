@@ -20,9 +20,9 @@ public class MsEmpruntApplication {
     @Bean
     CommandLineRunner start(EmpruntRepository empruntRepository) {
         return args -> {
-//            empruntRepository.save(Emprunt.builder().idEtudiant(1L).idLivre(1L).dateEmprunt(new LocalData()).build());
-//            empruntRepository.save(Emprunt.builder().idEtudiant(2L).idLivre(2L).dateEmprunt(new Date()).build());
-//            empruntRepository.save(Emprunt.builder().idEtudiant(3L).idLivre(3L).dateEmprunt(new Date()).build());
+            empruntRepository.save(Emprunt.builder().idEtudiant(1L).idLivre(1L).dateEmprunt(new Date()).build());
+            empruntRepository.save(Emprunt.builder().idEtudiant(2L).idLivre(2L).dateEmprunt(new Date()).build());
+            empruntRepository.save(Emprunt.builder().idEtudiant(3L).idLivre(3L).dateEmprunt(new Date()).build());
 
         };
     }
